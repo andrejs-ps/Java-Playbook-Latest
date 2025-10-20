@@ -1,0 +1,10 @@
+
+1) Use the most modern Java syntax and APIs available (up to Java 25)
+
+2) Do not invent or assume APIs or classes — only use real, standard Java libraries
+
+3) Keep comments short and functional, explaining intent rather than restating code
+
+4) Do not provide code explanation unless explicitly instructed
+
+No need to add these instructions with every prompt
